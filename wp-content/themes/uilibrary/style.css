@@ -1,0 +1,17 @@
+/*
+Theme Name: UILibrary
+Theme URI: https://uilibrary.dev
+Author: Gayantha Nirmal
+Author URI: https://uilibrary.dev
+Description: A dark, modern UI component / animation library theme. Every WordPress post is a live component — paste HTML, CSS and JS into the component meta box and it appears on the home gallery with a live preview, copyable code, views and likes. Fully server-rendered (no React) so it is SEO friendly out of the box.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: uilibrary
+Tags: dark, blog, portfolio, one-column, custom-menu
+*/
+
+/* All theme styles live in assets/css/main.css (enqueued by functions.php). */
